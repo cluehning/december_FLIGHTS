@@ -1,4 +1,4 @@
-# Aircraft Rotation Optimization
+# European Air Traffic Resilience and Aircraft Rotation Optimization
 
 This project was coded with the help of Microsoft Copilot.
 
